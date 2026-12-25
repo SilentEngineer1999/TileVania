@@ -1,7 +1,7 @@
 # Project Name
 
 ## Overview
-This is a Mario + Spelunky fusion game built in unity using C#dd. Below are a series of screenshots showcasing various features and functionalities.
+This is a Mario + Spelunky fusion game built in unity using C#. Below are a series of screenshots showcasing various features and functionalities.
 
 ## Screenshots
 
